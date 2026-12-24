@@ -1,7 +1,7 @@
 # SauceHub
 Firmware for the SauceBox, a OpenSauce-themed power station with an integrated breathalyzer that only turns on if the user's BAC is sufficiently elevated. The power station is controlled by a T-piece from the OpenSauce 2026 badge
 
-This repository is a PlatformIO project. To flash the code, simply clone the repository and open it in VSCode with the PlatformIO extension installed, connect your OpenSauce 2026 badge T-Piece into your computer with a USBC cable, navigate to the `PROJECT TASKS` -> `mkrzero` -> `General` section in the PlatformIO tab, and select Upload. The eyes should turn off and the fourth LED in the indicator should turn on, followed by the relay clicking rapidly as the firmware is uploaded.
+This repository is a PlatformIO project. To flash the code, simply clone the repository and open it in VSCode with the PlatformIO extension installed, connect your OpenSauce 2026 badge T-Piece into your computer with a USBC cable, navigate to the `PROJECT TASKS` -> `mkrzero` -> `General` section in the PlatformIO tab, and select Upload. The eyes should turn off and the fourth LED in the indicator should turn on, followed by the relay clicking rapidly as the firmware is uploaded. If nothing happens and the PlatformIO console is stuck on Uploading, try clicking the Upload button again. Sometimes the T-piece does not correctly respond to the upload command the first time.
 
 To flash the original firmware back to the T-piece, clone the [original firmware repository](https://github.com/calebmarting/os2026-badge) and follow the same steps above.
 
